@@ -16,8 +16,6 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false  # includes social icons at the bottom of the page
 ---
 
-Hey, I'm **Haricharan**! I'm a PhD Student in Electrical Engineering at Georgia Institute of Technology. I previously completed my dual degree (combined bachelor's / master's) at Indian Institute of Technology Madras with the Governor's Gold Medal.
+Hey, I'm **Hari**! I'm a PhD Student in Electrical Engineering at Georgia Tech, where I am fortunate to be working with Prof. [Ashwin Pananjady](https://sites.gatech.edu/ashwin-pananjady/). I previously completed my dual degree (combined bachelor's / master's) at Indian Institute of Technology Madras with the Governor's Gold Medal. I am fortunate to have worked with Profs. Andrew Thangaraj, Rahul Vaze, Arvind Rameshwar, Krishna Jagannathan, and Meghana Nasre in the past.
 
-I'm deeply passionate about research in *Electrical Engineering* using mathematical principles. In particular, I'm excited about the subtle interplay of learning, optimization, and information theory. My research interests are primarily two-fold:
-- *Advancing statistical learning and estimation to better characterize data-processing mechanisms:* I aim to develop learning methods and rigorously establish their performance guarantees and information-theoretic limits.
-- *Investigating how optimization enables effective inference from observations:* I intend to examine how optimization algorithms interact with statistical models and establish their convergence and risk bounds.
+My primary research interests include Statistics, Optimization, and Machine Learning. In particular, I aim to use mathematical techniques to address challenges in statistical learning in time-series settings, information theory, and distribution estimation.

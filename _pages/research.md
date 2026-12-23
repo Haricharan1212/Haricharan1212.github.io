@@ -9,7 +9,7 @@ nav_order: 2
 
 {% include scripts/mathjax.html %}
 
-You can find my Google Scholar page [here](https://scholar.google.com/citations?user=EH_qcqkAAAAJ&hl=en).
+You can find my Google Scholar page [here](https://scholar.google.com/citations?user=EH_qcqkAAAAJ&hl=en) for a complete list of updated publications.
 
 #### Research in Distribution Estimation
 
@@ -31,7 +31,7 @@ How will one get such a synonymous distribution practically? We analyze this in 
 
 3\. **Semantic Smoothing for Language Models via Distribution Estimation and Embeddings**  
    **H. Balasundaram**, S. S. Narashiman, P. Mathur, A. Thangaraj.  
-   *Accepted to Information Theory Workshop*, 2026. [arXiv](https://arxiv.org/abs/2605.07994).
+   *Information Theory Workshop*, 2026. [arXiv](https://arxiv.org/abs/2605.07994).
 
 ---
 
@@ -48,7 +48,7 @@ We show that incurring a constraint violation reduces either the *area* or the *
 
 1\. **Breaking the $$O(\sqrt{T})$$ Cumulative Constraint Violation Barrier while Achieving $$O(\sqrt{T})$$ Static Regret in Constrained Online Convex Optimization**  
    **H. Balasundaram**, Karthick Krishna Mahendran, Rahul Vaze.  
-   *Accepted to Performance* 2026. [arXiv](https://arxiv.org/abs/2603.20671)
+   *Performance* 2026. [arXiv](https://arxiv.org/abs/2603.20671)
 
 Next, we consider a case where a single function $$f$$ is known and constraint sets are shown online, and an algorithm has to simultaneously control both the regret and the movement cost. This is the problem of *Convex Optimization with Nested Evolving feasible Sets (CONES)*. We prove that it is, in general, possible to get non-positive regret and $$\log(T)$$ movement cost for a wide class of functions $$f$$.
 
@@ -62,7 +62,7 @@ Next, we consider a case where a single function $$f$$ is known and constraint s
 
 1\. **Learning to Transmit Over Unknown Erasure Channels with Empirical Erasure Rate Feedback**     
    **H. Balasundaram**, K. Jagannathan.  
-   *Accepted to Information Theory Workshop*, 2026. [arXiv](https://arxiv.org/abs/2507.08599).
+   *Information Theory Workshop*, 2026. [arXiv](https://arxiv.org/abs/2507.08599).
 
 ---
 
